@@ -1,0 +1,4 @@
+[build]
+  base = "project-bolt-sb1-pk3dupfh (1)/project"
+  command = "npm install && npm run build"
+  publish = "dist"
